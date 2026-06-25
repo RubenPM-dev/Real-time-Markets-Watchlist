@@ -27,6 +27,7 @@
 		51958D562FEC06D40068C3EE /* Real-time Markets Watchlist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Real-time Markets Watchlist.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		51958D632FEC06D60068C3EE /* Real-time Markets WatchlistTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Real-time Markets WatchlistTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		51958D6D2FEC06D60068C3EE /* Real-time Markets WatchlistUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Real-time Markets WatchlistUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		51958DA12FEC2AE60068C3EE /* Real-time Markets Watchlist.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; name = "Real-time Markets Watchlist.xctestplan"; path = "Real-time Markets WatchlistTests/Real-time Markets Watchlist.xctestplan"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +76,7 @@
 		51958D4D2FEC06D40068C3EE = {
 			isa = PBXGroup;
 			children = (
+				51958DA12FEC2AE60068C3EE /* Real-time Markets Watchlist.xctestplan */,
 				51958D582FEC06D40068C3EE /* Real-time Markets Watchlist */,
 				51958D662FEC06D60068C3EE /* Real-time Markets WatchlistTests */,
 				51958D702FEC06D60068C3EE /* Real-time Markets WatchlistUITests */,
